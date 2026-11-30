@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riyadh Card Predictions — UFC Fight Night: Adesanya vs. Magomedov</title>
+  <style>
+    :root {
+      --accent: #6d4aff;
+      --text: #1a1a2e;
+      --muted: #6b6b80;
+      --bg: #fafafc;
+      --border: #ececf2;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 48px 24px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); margin-bottom: 28px; font-size: 0.98rem; }
+    .model-note {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+    .model-note strong { color: var(--accent); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      font-size: 0.88rem;
+    }
+    th {
+      background: var(--accent);
+      color: #fff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    td { padding: 11px 14px; border-top: 1px solid var(--border); vertical-align: top; }
+    tr:nth-child(even) td { background: #f8f7ff; }
+    .bout { font-weight: 600; }
+    .pick { font-weight: 700; color: var(--accent); white-space: nowrap; }
+    .coinflip .pick { color: #b06b00; }
+    .mkt-disagree { background: #fff3f0 !important; }
+    .footnote { margin-top: 22px; color: var(--muted); font-size: 0.82rem; }
+    .back { display: inline-block; margin-bottom: 20px; color: var(--accent); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="index.html">&larr; Back to Home</a>
+    <h1>Riyadh Card Predictions</h1>
+    <p class="subtitle">UFC Fight Night: Adesanya vs. Magomedov &middot; Dec 5, 2026 &middot; The Venue, Riyadh &middot; generated Nov 30, 2026 (V3 model, post-bugfix)</p>
+
+    <div class="model-note">
+      <strong>V3 model</strong> = leak-free fight statistics + market odds.
+      Holdout accuracy <strong>70.8%</strong>, top-quartile confidence <strong>83.2%</strong>,
+      Brier 0.1986 vs market-alone 0.1988. Picks are probabilities &mdash; not certainties;
+      an honest ceiling is roughly 3 upsets per 14-bout card.
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Bout</th>
+          <th>V3 Pick</th>
+          <th>Market Line</th>
+          <th>Stat-Only (V2)</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="bout">Israel Adesanya vs Sharabutdin Magomedov</td>
+          <td class="pick">Adesanya 61/39</td>
+          <td>60/40 Adesanya</td>
+          <td>51/49</td>
+          <td>Stats and market agree; age + accuracy driven.</td>
+        </tr>
+        <tr>
+          <td class="bout">Ian Machado Garry vs Yaroslav Amosov</td>
+          <td class="pick coinflip-pick" style="color:#b06b00;">50/50 dead heat</td>
+          <td>61/39 Garry</td>
+          <td>41/59 Amosov</td>
+          <td>Genuine toss-up &mdash; three model versions point different ways.</td>
+        </tr>
+        <tr class="mkt-disagree">
+          <td class="bout">Levan Chokheli vs Islam Dulatov</td>
+          <td class="pick">Chokheli 61/39</td>
+          <td><strong>62/38 Dulatov</strong></td>
+          <td>78/22 Chokheli</td>
+          <td>⚠️ Biggest model-vs-market disagreement on the card (line flipped to Dulatov &minus;184).</td>
+        </tr>
+        <tr>
+          <td class="bout">Magomed Tuchalov vs Ion Cu&#539;elaba</td>
+          <td class="pick">Tuchalov 70/30</td>
+          <td>62/38 Tuchalov</td>
+          <td>76/24</td>
+          <td>Strong conviction pick &mdash; youth gap is the driver.</td>
+        </tr>
+        <tr>
+          <td class="bout">Luke Riley vs Gabriel Santos</td>
+          <td class="pick">Riley 67/33</td>
+          <td>56/44 Riley</td>
+          <td>69/31</td>
+          <td>Model and market aligned.</td>
+        </tr>
+        <tr>
+          <td class="bout">Marco Tulio vs Park Jun-yong</td>
+          <td class="pick">Tulio 71/29</td>
+          <td>62/38 Tulio</td>
+          <td>71/29</td>
+          <td>Highest-confidence pick on the card.</td>
+        </tr>
+        <tr>
+          <td class="bout">Mateusz Rebecki vs Elves Brener</td>
+          <td class="pick">Rebecki 55/45</td>
+          <td>55/45 Rebecki</td>
+          <td>55/45</td>
+          <td>New booking; barely a lean, treat as near coin-flip.</td>
+        </tr>
+        <tr>
+          <td class="bout">Mairon Santos vs Akbar Abdullaev</td>
+          <td class="pick">&mdash;</td>
+          <td>No line captured</td>
+          <td>&mdash;</td>
+          <td>Unpredictable: no fight data on Abdullaev in any source.</td>
+        </tr>
+        <tr>
+          <td class="bout">Bruno Silva vs Jafel Filho</td>
+          <td class="pick">Filho 52/48</td>
+          <td>47/53 Filho</td>
+          <td>53/47 Silva</td>
+          <td>Faint lean; stat model computed on the flyweight Silva (disambiguated).</td>
+        </tr>
+        <tr>
+          <td class="bout">Uran Satybaldiev vs Ivan Gnizditskiy</td>
+          <td class="pick">Market only: Satybaldiev 53/47</td>
+          <td>53/47 Satybaldiev</td>
+          <td>&mdash;</td>
+          <td>Gnizditskiy is a debutant &mdash; no stat history, market-only read.</td>
+        </tr>
+        <tr>
+          <td class="bout">Robert Bryczek vs Anvarbek Daniyalbekov</td>
+          <td class="pick">&mdash;</td>
+          <td>No line captured</td>
+          <td>&mdash;</td>
+          <td>Both debutants &mdash; no data either side.</td>
+        </tr>
+        <tr>
+          <td class="bout">Pavel Andrusca vs Mahammadali Osmanli</td>
+          <td class="pick">Andrusca 69/31</td>
+          <td>59/41 Andrusca</td>
+          <td>73/27</td>
+          <td>Line retained from earlier capture &mdash; confirm bout is still on.</td>
+        </tr>
+        <tr>
+          <td class="bout">Abdul Hussein vs Hecher Sosa</td>
+          <td class="pick">Hussein 60/40</td>
+          <td>60/40 Hussein</td>
+          <td>53/47</td>
+          <td>Fresh line moved from pick'em toward Hussein.</td>
+        </tr>
+        <tr>
+          <td class="bout">Matthieu Duclos vs Modestino Rodrigues</td>
+          <td class="pick">Market only: Duclos 56/44</td>
+          <td>56/44 Duclos</td>
+          <td>&mdash;</td>
+          <td>Rodrigues is a debutant &mdash; market-only read.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="footnote">
+      Model: V3 logistic regression on point-in-time rolling pre-fight features (no lookahead bias)
+      joined with vig-removed BestFightOdds closing moneylines. Trained on UFC events 2015&ndash;2022,
+      evaluated on 2023+ holdout (n=1,385 odds-matched fights). Lines captured Nov 30, 2026 from
+      UFCalendar / AgentMMA / PlaceBets / RotoWire. Probabilities are model estimates, not guarantees.
+    </p>
+  </div>
+</body>
+</html>

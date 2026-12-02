@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Riyadh Card Predictions — UFC Fight Night: Adesanya vs. Magomedov</title>
+  <title>Riyadh Card Predictions — UFC Fight Night: Adesanya vs. Kopylov</title>
   <style>
     :root {
       --accent: #6d4aff;
@@ -65,7 +65,7 @@
   <div class="container">
     <a class="back" href="index.html">&larr; Back to Home</a>
     <h1>Riyadh Card Predictions</h1>
-    <p class="subtitle">UFC Fight Night: Adesanya vs. Magomedov &middot; Dec 5, 2026 &middot; The Venue, Riyadh &middot; generated Nov 30, 2026 (V3 model, post-bugfix)</p>
+    <p class="subtitle">UFC Fight Night: Adesanya vs. Kopylov &middot; Dec 5, 2026 &middot; The Venue, Riyadh &middot; generated Dec 2, 2026 (V3 model, post-bugfix) &middot; <em>late change: Shara Magomedov withdrew, Roman Kopylov in on 3 days' notice</em></p>
 
     <div class="model-note">
       <strong>V3 model</strong> = leak-free fight statistics + market odds.
@@ -86,11 +86,11 @@
       </thead>
       <tbody>
         <tr>
-          <td class="bout">Israel Adesanya vs Sharabutdin Magomedov</td>
-          <td class="pick">Adesanya 61/39</td>
-          <td>60/40 Adesanya</td>
-          <td>51/49</td>
-          <td>Stats and market agree; age + accuracy driven.</td>
+          <td class="bout">Israel Adesanya vs Roman Kopylov</td>
+          <td class="pick">Adesanya 65/35</td>
+          <td>58/42 Adesanya</td>
+          <td>58/42</td>
+          <td>Late replacement main event (Magomedov withdrew). Kopylov is 13-fight UFC veteran, same age, weaker stats &mdash; market opens Adesanya &minus;155 / Kopylov +130. Short-notice variance is not priced in.</td>
         </tr>
         <tr>
           <td class="bout">Ian Machado Garry vs Yaroslav Amosov</td>
@@ -189,8 +189,9 @@
     <p class="footnote">
       Model: V3 logistic regression on point-in-time rolling pre-fight features (no lookahead bias)
       joined with vig-removed BestFightOdds closing moneylines. Trained on UFC events 2015&ndash;2022,
-      evaluated on 2023+ holdout (n=1,385 odds-matched fights). Lines captured Nov 30, 2026 from
-      UFCalendar / AgentMMA / PlaceBets / RotoWire. Probabilities are model estimates, not guarantees.
+      evaluated on 2023+ holdout (n=1,385 odds-matched fights). Lines captured Dec 2, 2026 from
+      UFCalendar / AgentMMA / PlaceBets / DraftKings Network (main event opening line).
+      Spivac vs Pinto was removed from the card after a withdrawal. Probabilities are model estimates, not guarantees.
     </p>
   </div>
 </body>
